@@ -1,11 +1,9 @@
 # Kina 聚合登录
 
-> WordPress 聚合登录插件，支持 QQ、微信、支付宝、GitHub 扫码登录，自动创建/绑定账号，免密一键登录。
+Kina 聚合登录让访客用 QQ、微信、支付宝或 GitHub 扫码登录 WordPress。首次登录时，访客可以创建新账号或绑定已有账号。
 
 [![Version](https://img.shields.io/badge/version-3.0.0-blue)](https://github.com/muyi3919/kina-social-login)
 [![License](https://img.shields.io/badge/license-GPL--2.0%2B-green)](https://www.gnu.org/licenses/gpl-2.0.html)
-
----
 
 ## 功能特性
 
@@ -16,8 +14,6 @@
 - **数据隔离**：v3.0 起使用全新数据表 `wp_kina_social_accounts`，与旧版完全隔离
 - **Font Awesome 图标**：登录按钮和后台界面统一使用品牌图标
 - **弹窗交互**：登录/绑定采用弹出窗口，体验流畅
-
----
 
 ## 安装
 
@@ -37,8 +33,6 @@ git clone https://github.com/muyi3919/kina-social-login.git
 
 然后在后台激活插件。
 
----
-
 ## 配置
 
 在 **设置 → Kina 社交登录** 页面配置：
@@ -48,8 +42,6 @@ git clone https://github.com/muyi3919/kina-social-login.git
 | AppID | 从 uniqueker.top 获取的 AppID |
 | AppKey | 从 uniqueker.top 获取的 AppKey |
 | 自动注册 | 勾选后首次扫码可直接创建新账号；关闭则只能绑定已有账号 |
-
----
 
 ## 使用
 
@@ -77,8 +69,6 @@ git clone https://github.com/muyi3919/kina-social-login.git
 - 点击「绑定」跳转授权，绑定新社交账号
 - 点击「解绑」解除已有绑定
 
----
-
 ## 数据表结构
 
 v3.0 起使用全新表 `wp_kina_social_accounts`：
@@ -99,8 +89,6 @@ CREATE TABLE wp_kina_social_accounts (
 );
 ```
 
----
-
 ## 更新日志
 
 | 版本  | 更新内容 |
@@ -117,14 +105,10 @@ CREATE TABLE wp_kina_social_accounts (
 | v1.0.1  | 修复：登录按钮直接指向 API 导致显示 JSON，改为后端请求再跳转 |
 | v1.0.0 | 初始版本，支持 QQ/微信/支付宝/GitHub 聚合登录，后台绑定，前台扫码登录 |
 
----
-
 ## 作者
 
 **kina漫记** · [kina.ink](https://kina.ink)
 
----
-
-## License
+## 许可证
 
 GPL-2.0+
